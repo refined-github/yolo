@@ -106,3 +106,10 @@ nav.rgh-extensible-nav {
 		}
 	}
 }
+
+/* https://github.com/refined-github/refined-github/pull/10453 */
+nav.rgh-extensible-nav .UnderlineNav-item::after {
+	right: 0 !important;
+	translate: none !important;
+	transform: none !important;
+}
